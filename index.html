@@ -3,64 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ron Mosenzon - Personal Homepage</title>
+    <title>Ron Mosenzon - TTIC</title>
+    <meta name="description" content="Ron Mosenzon, Ph.D. student in theoretical computer science at the Toyota Technological Institute at Chicago (TTIC), working on graph algorithms. On the job market for postdoctoral and industry positions.">
     <style>
         /* Reset some default styles */
-        body, h1, h2, p {
+        body, h1, h2, h3, p {
             margin: 0;
             padding: 0;
         }
 
-        /* Set a background color and text color */
         body {
             background-color: #f0f0f0;
             font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
             color: #333;
         }
 
-        /* Style the header */
+        /* Header */
         header {
             background-color: #007bff;
             color: #fff;
             text-align: center;
-            padding: 20px 0;
+            padding: 20px 0 16px 0;
         }
 
-        /* Style the main content */
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 6px;
+        }
+
+        header .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        /* Main content */
         .container {
             max-width: 1000px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 20px 30px 30px 30px;
             background-color: #fff;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
         }
 
-        h1 {
-            font-size: 28px;
-            margin-bottom: 10px;
-        }
-
         h2 {
             font-size: 24px;
-            margin-top: 20px;
-            margin-bottom: 10px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #ddd;
         }
 
         h3 {
             font-size: 18px;
-            margin: 15px 0 10px 0;
+            margin: 16px 0 10px 0;
             color: #555;
         }
 
         p {
             font-size: 16px;
-            margin-bottom: 15px;
-            line-height: 1.4;
+            margin-bottom: 14px;
+            line-height: 1.45;
         }
 
-        /* Style links */
         a {
             color: #007bff;
             text-decoration: none;
@@ -70,17 +74,66 @@
             text-decoration: underline;
         }
 
+        /* Top section: about + photo */
+        .top {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .top .about {
+            flex: 1;
+        }
+
+        .top .photo {
+            flex: 0 0 260px;
+            margin-top: 28px;
+        }
+
+        .profile-image {
+            width: 100%;
+            height: auto;
+            border-radius: 50%;
+        }
+
+        /* Job-market notice */
+        .job-market {
+            background-color: #eef5ff;
+            border-left: 4px solid #007bff;
+            padding: 12px 16px;
+            margin: 20px 0 16px 0;
+            font-size: 16px;
+            line-height: 1.45;
+        }
+
+        /* Quick links */
+        .links {
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        .links a {
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .links .sep {
+            color: #aaa;
+            margin: 0 8px;
+        }
+
         /* Publications */
         .note {
             font-style: italic;
             color: #666;
             font-size: 14px;
+            margin-bottom: 6px;
         }
 
         .pub {
             margin-bottom: 18px;
             font-size: 16px;
-            line-height: 1.4;
+            line-height: 1.45;
         }
 
         .pub-title {
@@ -91,121 +144,148 @@
             color: #555;
         }
 
-        /* Style the email address */
-        .email {
-            font-weight: bold;
-            font-size: 18px;
-            margin-top: 20px;
+        ul.plain {
+            list-style: none;
+            padding: 0;
+            margin: 0;
         }
 
-        /* Create a two-column layout */
-        .two-columns {
-            display: flex;
-            flex-wrap: wrap;
+        ul.plain li {
+            font-size: 16px;
+            line-height: 1.45;
+            margin-bottom: 10px;
         }
 
-        .column {
-            flex: 1;
-            margin-left: 20px;
+        .when {
+            color: #666;
         }
 
-        /* Style the image */
-        .profile-image {
-            max-width: 100%;
-            height: auto;
-            border-radius: 50%;
+        /* Phones and narrow windows: stack the photo above the text */
+        @media (max-width: 700px) {
+            .container {
+                padding: 16px;
+            }
+
+            .top {
+                flex-direction: column-reverse;
+                align-items: center;
+                gap: 0;
+            }
+
+            .top .photo {
+                flex: none;
+                width: 180px;
+                margin-top: 10px;
+            }
         }
     </style>
 </head>
 <body>
     <header>
         <h1>Ron Mosenzon</h1>
+        <div class="subtitle">Ph.D. student, Toyota Technological Institute at Chicago</div>
     </header>
     <div class="container">
-        <div class="two-columns">
-            <div class="column">
+        <div class="top">
+            <div class="about">
+                <div class="job-market">
+                    <strong>I am on the job market</strong> for postdoctoral positions starting in Fall 2027, as well as for industry positions.
+                </div>
+
+                <div class="links">
+                    <a href="Ron_Mosenzon_CV.pdf">CV</a><span class="sep">|</span><a href="https://scholar.google.com/citations?user=KfOsg_EAAAAJ">Google Scholar</a><span class="sep">|</span><a href="https://dblp.org/pid/324/5559.html">DBLP</a><span class="sep">|</span><a href="mailto:ron.mosenzon@ttic.edu">ron.mosenzon@ttic.edu</a>
+                </div>
+
                 <section>
                     <h2>About Me</h2>
-                    <p>I'm a fifth-year Ph.D. student at the Toyota Technological Institute at Chicago (TTIC), advised by Prof. Julia Chuzhoy. My expected graduation date is Summer 2027.</p>
+                    <p>I'm a fifth-year Ph.D. student at the Toyota Technological Institute at Chicago (TTIC), advised by Prof. Julia Chuzhoy. I expect to graduate in Summer 2027.</p>
                     <p>I am interested in algorithms for central graph problems in a variety of settings, including fast classical algorithms, approximation algorithms, dynamic algorithms and more. Some of my work focuses on flow, cut and distance-based problems in graphs.</p>
-                    <p>I got my B.Sc. in Computer Science at the Open University of Israel, and my M.Sc. in Computer Science at the Weizmann Institute of Science, where I was advised by Prof. Robert Krauthgamer.</p>
-                    <!-- Optional links: uncomment and fill in the URLs.
-                    <p><a href="CV.pdf">CV</a> &middot; <a href="GOOGLE_SCHOLAR_URL">Google Scholar</a></p>
-                    -->
+                    <p>Before TTIC, I got my M.Sc. in Computer Science at the Weizmann Institute of Science, where I was advised by Prof. Robert Krauthgamer, and my B.Sc. in Computer Science (summa cum laude) at the Open University of Israel.</p>
                 </section>
-
-                <section>
-                    <h2>Publications</h2>
-                    <p class="note">Following the convention in theoretical computer science, authors are listed alphabetically.</p>
-
-                    <h3>Under submission</h3>
-                    <div class="pub">
-                        <div class="pub-title">A Unified and Simplified Framework for Dynamic Distance-Based Graph Problems</div>
-                        <div>Julia Chuzhoy, Ron Mosenzon</div>
-                    </div>
-
-                    <h3>Conference publications</h3>
-                    <div class="pub">
-                        <div class="pub-title">Non-Integral &ell;<sub>p</sub>-Shortest Path</div>
-                        <div>Charlie Carlson, Yury Makarychev, Ron Mosenzon</div>
-                        <div class="pub-venue">To appear in ITCS 2027.</div>
-                    </div>
-
-                    <div class="pub">
-                        <div class="pub-title"><a href="https://arxiv.org/abs/2512.09080">Almost-Optimal Approximation Algorithms for Global Minimum Cut in Directed Graphs</a></div>
-                        <div>Ron Mosenzon</div>
-                        <div class="pub-venue">STOC 2026. <a href="https://arxiv.org/abs/2512.09080">[arXiv]</a></div>
-                    </div>
-
-                    <div class="pub">
-                        <div class="pub-title"><a href="https://arxiv.org/abs/2512.24355">Faster Algorithms for Global Minimum Vertex-Cut in Directed Graphs</a></div>
-                        <div>Julia Chuzhoy, Ron Mosenzon, Ohad Trabelsi</div>
-                        <div class="pub-venue">SODA 2026. <a href="https://arxiv.org/abs/2512.24355">[arXiv]</a> <a href="https://epubs.siam.org/doi/abs/10.1137/1.9781611978971.199">[Proceedings]</a></div>
-                    </div>
-
-                    <div class="pub">
-                        <div class="pub-title"><a href="https://arxiv.org/abs/2510.21058">Hardness of Approximation for Shortest Path with Vector Costs</a></div>
-                        <div>Charlie Carlson, Yury Makarychev, Ron Mosenzon</div>
-                        <div class="pub-venue">SODA 2026. <a href="https://arxiv.org/abs/2510.21058">[arXiv]</a> <a href="https://epubs.siam.org/doi/abs/10.1137/1.9781611978971.143">[Proceedings]</a></div>
-                    </div>
-
-                    <div class="pub">
-                        <div class="pub-title"><a href="https://arxiv.org/abs/2403.10365">Scalable Algorithms for Individual Preference Stable Clustering</a></div>
-                        <div>Ron Mosenzon, Ali Vakilian</div>
-                        <div class="pub-venue">AISTATS 2024. <a href="https://arxiv.org/abs/2403.10365">[arXiv]</a> <a href="https://proceedings.mlr.press/v238/mosenzon24a">[Proceedings]</a></div>
-                    </div>
-
-                    <div class="pub">
-                        <div class="pub-title"><a href="https://arxiv.org/abs/2207.07363">Exact Flow Sparsification Requires Unbounded Size</a></div>
-                        <div>Robert Krauthgamer, Ron Mosenzon</div>
-                        <div class="pub-venue">SODA 2023. <a href="https://arxiv.org/abs/2207.07363">[arXiv]</a> <a href="https://epubs.siam.org/doi/abs/10.1137/1.9781611977554.ch91">[Proceedings]</a></div>
-                    </div>
-                </section>
-
-                <section class="teaching">
-                    <h2>Teaching</h2>
-                    <p>TA for "Algorithms" (TTIC, instructor: Prof. Julia Chuzhoy), Autumn 2024</p>
-                    <p>TA for "Approximation Algorithms" (TTIC, instructor: Prof. Julia Chuzhoy), Autumn 2023</p>
-                </section>
-
-                <section>
-                    <h2>Service</h2>
-                    <p>Reviewer for SODA, STOC, FOCS and ICALP.</p>
-                    <p>Co-organizer of the 7th TTIC Student Workshop (2024).</p>
-                </section>
-
-                <div class="email">
-                    Contact me at: <a href="mailto:ron.mosenzon@ttic.edu">ron.mosenzon@ttic.edu</a>
-                </div>
             </div>
-            <div class="column">
+            <div class="photo">
                 <img class="profile-image" src="./resource/homepage_photo.jpeg" alt="Ron Mosenzon">
             </div>
         </div>
+
+        <section>
+            <h2>Publications</h2>
+            <p class="note">Following the convention in theoretical computer science, authors are listed alphabetically. In all papers, all the main ideas are the authors' own, not AI-generated.</p>
+
+            <h3>Under submission</h3>
+            <div class="pub">
+                <div class="pub-title"><a href="https://github.com/sigact-stoc/stoc2027/releases/download/papers-1/614.pdf">A Unified and Simplified Framework for Dynamic Distance-Based Graph Problems</a></div>
+                <div>Julia Chuzhoy, Ron Mosenzon</div>
+                <div class="pub-venue">Submitted to STOC 2027. <a href="https://github.com/sigact-stoc/stoc2027/releases/download/papers-1/614.pdf">[PDF]</a></div>
+            </div>
+
+            <h3>Conference publications</h3>
+            <div class="pub">
+                <div class="pub-title">Non-Integral &ell;<sub>p</sub>-Shortest Path</div>
+                <div>Charlie Carlson, Yury Makarychev, Ron Mosenzon</div>
+                <div class="pub-venue">To appear in ITCS 2027.</div>
+            </div>
+
+            <div class="pub">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2512.09080">Almost-Optimal Approximation Algorithms for Global Minimum Cut in Directed Graphs</a></div>
+                <div>Ron Mosenzon</div>
+                <div class="pub-venue">STOC 2026. <a href="https://arxiv.org/abs/2512.09080">[arXiv]</a> <a href="https://doi.org/10.1145/3798129.3800732">[Proceedings]</a></div>
+            </div>
+
+            <div class="pub">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2512.24355">Faster Algorithms for Global Minimum Vertex-Cut in Directed Graphs</a></div>
+                <div>Julia Chuzhoy, Ron Mosenzon, Ohad Trabelsi</div>
+                <div class="pub-venue">SODA 2026. <a href="https://arxiv.org/abs/2512.24355">[arXiv]</a> <a href="https://doi.org/10.1137/1.9781611978971.199">[Proceedings]</a></div>
+            </div>
+
+            <div class="pub">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2510.21058">Hardness of Approximation for Shortest Path with Vector Costs</a></div>
+                <div>Charlie Carlson, Yury Makarychev, Ron Mosenzon</div>
+                <div class="pub-venue">SODA 2026. <a href="https://arxiv.org/abs/2510.21058">[arXiv]</a> <a href="https://doi.org/10.1137/1.9781611978971.143">[Proceedings]</a></div>
+            </div>
+
+            <div class="pub">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2403.10365">Scalable Algorithms for Individual Preference Stable Clustering</a></div>
+                <div>Ron Mosenzon, Ali Vakilian</div>
+                <div class="pub-venue">AISTATS 2024. <a href="https://arxiv.org/abs/2403.10365">[arXiv]</a> <a href="https://proceedings.mlr.press/v238/mosenzon24a.html">[Proceedings]</a></div>
+            </div>
+
+            <div class="pub">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2207.07363">Exact Flow Sparsification Requires Unbounded Size</a></div>
+                <div>Robert Krauthgamer, Ron Mosenzon</div>
+                <div class="pub-venue">SODA 2023. <a href="https://arxiv.org/abs/2207.07363">[arXiv]</a> <a href="https://doi.org/10.1137/1.9781611977554.ch91">[Proceedings]</a></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Research Visits</h2>
+            <ul class="plain">
+                <li>ETH Zurich, hosted by Prof. Maximilian Probst Gutenberg <span class="when">&mdash; September 2026</span></li>
+                <li>University of Michigan, hosted by Prof. Thatchaphol Saranurak <span class="when">&mdash; August 2026</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Teaching</h2>
+            <ul class="plain">
+                <li>TA for "Algorithms" (TTIC, instructor: Prof. Julia Chuzhoy) <span class="when">&mdash; Autumn 2024</span></li>
+                <li>TA for "Approximation Algorithms" (TTIC, instructor: Prof. Julia Chuzhoy) <span class="when">&mdash; Autumn 2023</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Service</h2>
+            <ul class="plain">
+                <li>Reviewer for SODA, STOC, FOCS and ICALP.</li>
+                <li>Co-organizer of the 7th TTIC Student Workshop (2024).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:ron.mosenzon@ttic.edu">ron.mosenzon@ttic.edu</a><br>
+            Toyota Technological Institute at Chicago, 6045 S. Kenwood Ave., Chicago, IL 60637, USA</p>
+        </section>
     </div>
 </body>
 </html>
-
-
-
-
